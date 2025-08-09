@@ -248,3 +248,8 @@ To know more about its features, check out our [website](https://scaffoldeth.io)
 We welcome contributions to Scaffold-ETH 2!
 
 Please see [CONTRIBUTING.MD](https://github.com/scaffold-eth/scaffold-eth-2/blob/main/CONTRIBUTING.md) for more information and guidelines for contributing to Scaffold-ETH 2.
+
+## Final notes
+
+vercel link: https://challenge-simple-dpucfo1sp-sphinxars-projects.vercel.app/myNFTs
+deployer address: 0xd8282a609E714b891ec367d1FF65774E6cEbCf9e
